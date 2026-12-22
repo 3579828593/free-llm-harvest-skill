@@ -55,6 +55,7 @@
 ## 已验收车道（2026-12-22）
 
 - Kilo 免费池（经 8326）：`kilo-free/kilo-auto/free`、`kilo-auto/small`、`nvidia/nemotron-3-ultra-550b-a55b:free`、`nvidia/nemotron-3.5-lightning:free` → 200 PONG
+- DS 免费池（经 8326）：`cline/deepseek/deepseek-v4-flash`（1M）、`freehub-amd-5/DeepSeek-V4.1-Flash`（1M）→ 200 PONG / DS-OK
 - LLM7：`gpt-oss:20b`（Bearer `unused`）→ 首测 200 PONG，之后日均额度 429
 - APIsFreeLLM：`free-ai` → 首测 200；随后本机 IP 403
 - AI Horde：`koboldcpp/Qwen3.5-35B-A3B-heretic-v2` 等 → 排队后 200
@@ -63,3 +64,4 @@
 ## 已排除
 
 - OVH kepler（1 年 1 次额度）、Pollinations（alias 失效）、DuckDuckGo（不可达）、1min.ai（无额度）、wb2api gpt-6.2（账号类型不允许）、our-free-model/*（502）、trae（限流）、aggregate/auto（无候选）、deepseek-account（402）、8330 freellmpool（502）、Kilo 其余 9 个模型（502/404）
+- 8326 其它 DS/GPT：workbuddy/gpt-* 400 账号类型不支持；qoder|qodercn DS 超时；dsweb 登录失效；bailian-ws 免费额度尽；intern-ai 限流；opencode* deepseek free QUOTA_EXCEEDED
