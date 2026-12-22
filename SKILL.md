@@ -95,6 +95,7 @@ codex exec --skip-git-repo-check -m unc:<alias> "只回复两个字：收到"
 - 「public / unused」key 是共享额度（LLM7），别当无限量。
 - OVH / Pollinations / DDG 在本机基本不可用。
 - 刷新任务每分钟改写目录 → 新前缀必须进 `refresh-catalog.js` skip。
+- 巡检已做成每周任务：`CodexFreeLanePatrol`（周日 09:30 跑 `C:\Users\obss\.codex\uncensored-hub\patrol.cmd`），报告在 `~/.codex/uncensored-hub/logs/patrol-report.json`。
 
 ## 7. 相关
 
