@@ -99,5 +99,7 @@ codex exec --skip-git-repo-check -m unc:<alias> "只回复两个字：收到"
 
 ## 7. 相关
 
+- 公益站导航 / 聚合网关 / 逆向仓库调研与注册门槛：同目录 `welfare-community.md`（2026-12-22）
+
 - `codex-model-bar` 技能：模型栏目录/路由/置顶/自动整理
 - GitHub 仓库：`3579828593/codex-model-bar-skill`、`3579828593/free-llm-harvest-skill`
